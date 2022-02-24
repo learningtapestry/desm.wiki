@@ -9,36 +9,36 @@ All the resources in the DESM tool can be accessed as JSON-LD through the `resou
 # Example response
 ```
 [
-    {
-        "uri": "http://localhost:3030/resources/abstract-class-sets/Audience",
-        "concepts": [
-            "http://localhost:3030/resources/abstract-classes/Current+Student",
-            "http://localhost:3030/resources/abstract-classes/Non-Citizen",
-            "http://localhost:3030/resources/abstract-classes/Non-Member",
-            "http://localhost:3030/resources/abstract-classes/Full-Time",
-            "http://localhost:3030/resources/abstract-classes/Current+Military+Spouse",
-            "http://localhost:3030/resources/abstract-classes/Public+Employee",
-            "http://localhost:3030/resources/abstract-classes/Resident",
-            "http://localhost:3030/resources/abstract-classes/Current+Military",
-            "http://localhost:3030/resources/abstract-classes/Former+Military+%2F+Veteran",
-            "http://localhost:3030/resources/abstract-classes/Private+Employee",
-            "http://localhost:3030/resources/abstract-classes/Member",
-            "http://localhost:3030/resources/abstract-classes/Current+Military+Dependent",
-            "http://localhost:3030/resources/abstract-classes/Part-Time",
-            "http://localhost:3030/resources/abstract-classes/Citizen",
-            "http://localhost:3030/resources/abstract-classes/Former+Military+Spouse",
-            "http://localhost:3030/resources/abstract-classes/Former+Student+%2F+Alumni",
-            "http://localhost:3030/resources/abstract-classes/Non-Resident",
-            "http://localhost:3030/resources/abstract-classes/Former+Military+Dependent",
-            "http://localhost:3030/resources/abstract-classes/Person",
-            "http://localhost:3030/resources/abstract-classes/Organization",
-            "http://localhost:3030/resources/abstract-classes/Course",
-            "http://localhost:3030/resources/abstract-classes/Credential",
-            "http://localhost:3030/resources/abstract-classes/Employment",
-            "http://localhost:3030/resources/abstract-classes/Competency",
-            "http://localhost:3030/resources/abstract-classes/Program+of+Study",
-            "http://localhost:3030/resources/abstract-classes/Earnings"
-        ]
-    }
+  {
+      "uri": "https://desmsolutions.org/resources/abstract-class-sets/Audience",
+      "concepts": [
+          "https://desmsolutions.org/resources/abstract-classes/Current+Student",
+          "https://desmsolutions.org/resources/abstract-classes/Non-Citizen",
+          "https://desmsolutions.org/resources/abstract-classes/Non-Member",
+          "https://desmsolutions.org/resources/abstract-classes/Full-Time",
+          "https://desmsolutions.org/resources/abstract-classes/Current+Military+Spouse",
+          "https://desmsolutions.org/resources/abstract-classes/Public+Employee",
+          "https://desmsolutions.org/resources/abstract-classes/Resident",
+          "https://desmsolutions.org/resources/abstract-classes/Current+Military",
+          "https://desmsolutions.org/resources/abstract-classes/Former+Military+%2F+Veteran",
+          "https://desmsolutions.org/resources/abstract-classes/Private+Employee",
+          "https://desmsolutions.org/resources/abstract-classes/Member",
+          "https://desmsolutions.org/resources/abstract-classes/Current+Military+Dependent",
+          "https://desmsolutions.org/resources/abstract-classes/Part-Time",
+          "https://desmsolutions.org/resources/abstract-classes/Citizen",
+          "https://desmsolutions.org/resources/abstract-classes/Former+Military+Spouse",
+          "https://desmsolutions.org/resources/abstract-classes/Former+Student+%2F+Alumni",
+          "https://desmsolutions.org/resources/abstract-classes/Non-Resident",
+          "https://desmsolutions.org/resources/abstract-classes/Former+Military+Dependent",
+          "https://desmsolutions.org/resources/abstract-classes/Person",
+          "https://desmsolutions.org/resources/abstract-classes/Organization",
+          "https://desmsolutions.org/resources/abstract-classes/Course",
+          "https://desmsolutions.org/resources/abstract-classes/Credential",
+          "https://desmsolutions.org/resources/abstract-classes/Employment",
+          "https://desmsolutions.org/resources/abstract-classes/Competency",
+          "https://desmsolutions.org/resources/abstract-classes/Program+of+Study",
+          "https://desmsolutions.org/resources/abstract-classes/Earnings"
+      ]
+  }
 ]
 ```
