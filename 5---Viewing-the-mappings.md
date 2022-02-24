@@ -1,6 +1,6 @@
-# Spine property mappings
-
 ![T3 Innovation Network Logo](https://res.cloudinary.com/ricardo-gamarra/image/upload/v1609273002/t3-desm/T3Logo_lv3xpn.png)
+
+# Spine property mappings
 
 This screen shows a list of spine properties by domain. There are a few sections to understand it.
 
