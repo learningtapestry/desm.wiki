@@ -47,16 +47,16 @@ All the resources in the DESM tool can be accessed as JSON-LD through the `resou
           "definition": "Person who is not a legally recognized subject of a particular nation, state, province, or commonwealth."
       },
       {
-        "uri": "https://desmsolutions.org/resources/abstract-classes/Non-Member",
-        "source_uri": "https://purl.org/ctdl/vocabs/audience/NonMember",
-        "pref_label": "Non-Member",
-        "definition": "Individual without membership status or privileges conferred by an organization, society, or recognized group."
+          "uri": "https://desmsolutions.org/resources/abstract-classes/Non-Member",
+          "source_uri": "https://purl.org/ctdl/vocabs/audience/NonMember",
+          "pref_label": "Non-Member",
+          "definition": "Individual without membership status or privileges conferred by an organization, society, or recognized group."
       },
       {
-        "uri": "https://desmsolutions.org/resources/abstract-classes/Full-Time",
-        "source_uri": "https://purl.org/ctdl/vocabs/audience/FullTime",
-        "pref_label": "Full-Time",
-        "definition": "Participation in a learning opportunity to an extent that meets the opportunity's requirements for full-time status."
+          "uri": "https://desmsolutions.org/resources/abstract-classes/Full-Time",
+          "source_uri": "https://purl.org/ctdl/vocabs/audience/FullTime",
+          "pref_label": "Full-Time",
+          "definition": "Participation in a learning opportunity to an extent that meets the opportunity's requirements for full-time status."
       }
   ]
 }
