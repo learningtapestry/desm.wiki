@@ -24,7 +24,3 @@ All are required fields. The organization is a list of all the available organiz
 ## And that's it!
 
 After pressing "Create", the user will receive a "Welcome" email with instructions to access the tool.
-
-> Continue reading ...
-- [Next - Welcome to the tool](https://github.com/t3-innovation-network/desm/tree/master/walkthrough/1-welcome-to-the-tool.md)
-- [Back to the main Readme file](https://github.com/t3-innovation-network/desm)
