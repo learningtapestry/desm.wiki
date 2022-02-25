@@ -61,3 +61,16 @@ All the resources in the DESM tool can be accessed as JSON-LD through the `resou
   ]
 }
 ```
+## Specific Abstract Class
+`/resources/abstract-classes/Citizen`
+
+### Example response
+```
+{
+  "uri": "https://desmsolutions.org/resources/abstract-classes/Citizen",
+  "source_uri": "https://purl.org/ctdl/vocabs/audience/Citizen",
+  "pref_label": "Citizen",
+  "definition": "Person who is a legally recognized subject of a particular nation, state, province, or commonwealth.",
+  "spine": "https://desmsolutions.org/resources/specifications/Spec+2"
+}
+```
