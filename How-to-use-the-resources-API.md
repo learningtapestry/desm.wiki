@@ -6,7 +6,7 @@ All the resources in the DESM tool can be accessed as JSON-LD through the `resou
 ## Abstract Class Sets
 - `/resources/abstract-class-sets`
 
-### Example response
+**Example response**
 ```
 [
   {
@@ -24,7 +24,7 @@ All the resources in the DESM tool can be accessed as JSON-LD through the `resou
 ## Specific Abstract Class Set
 `/resources/abstract-class-sets/Audience`
 
-### Example Response
+**Example response**
 
 ```
 {
@@ -64,7 +64,7 @@ All the resources in the DESM tool can be accessed as JSON-LD through the `resou
 ## Specific Abstract Class
 `/resources/abstract-classes/Citizen`
 
-### Example response
+**Example response**
 ```
 {
   "uri": "https://desmsolutions.org/resources/abstract-classes/Citizen",
@@ -72,5 +72,32 @@ All the resources in the DESM tool can be accessed as JSON-LD through the `resou
   "pref_label": "Citizen",
   "definition": "Person who is a legally recognized subject of a particular nation, state, province, or commonwealth.",
   "spine": "https://desmsolutions.org/resources/specifications/Spec+2"
+}
+```
+
+## Configuration Profiles List
+`/resources/configuration-profiles`
+
+**Example response**
+```
+[
+    "https://desmsolutions.org/resources/configuration-profiles/Test+Configuration+Profile"
+]
+```
+
+## Specific Configuration Profile
+`/resources/configuration-profiles/Test+Configuration+Profile`
+
+**Example Response**
+```
+{
+  "name": "Medical",
+  "createdAt": "12-18-2020",
+  "updatedAt": "12-18-2020",
+  "description": "This configuration profile is meant to hold mapping of specification related to the education area, with domains like student, organization, grade, etc.",
+  "abstractClasses": {...},
+  "mappingPredicates": {...},
+  "profileAdministrator": {...},
+  "standardsOrganizations": [...]
 }
 ```
