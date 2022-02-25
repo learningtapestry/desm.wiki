@@ -34,30 +34,9 @@ All the resources in the DESM tool can be accessed as JSON-LD through the `resou
   "description": "If the resource is applicable or available for any type of audience, do not select anything.",
   "created_at": "2022-02-24T16:56:16.136Z",
   "concepts": [
-      {
-          "uri": "https://desmsolutions.org/resources/abstract-classes/Current+Student",
-          "source_uri": "https://purl.org/ctdl/vocabs/audience/CurrentStudent",
-          "pref_label": "Current Student",
-          "definition": "Student currently participating in a learning opportunity."
-      },
-      {
-          "uri": "https://desmsolutions.org/resources/abstract-classes/Non-Citizen",
-          "source_uri": "https://purl.org/ctdl/vocabs/audience/NonCitizen",
-          "pref_label": "Non-Citizen",
-          "definition": "Person who is not a legally recognized subject of a particular nation, state, province, or commonwealth."
-      },
-      {
-          "uri": "https://desmsolutions.org/resources/abstract-classes/Non-Member",
-          "source_uri": "https://purl.org/ctdl/vocabs/audience/NonMember",
-          "pref_label": "Non-Member",
-          "definition": "Individual without membership status or privileges conferred by an organization, society, or recognized group."
-      },
-      {
-          "uri": "https://desmsolutions.org/resources/abstract-classes/Full-Time",
-          "source_uri": "https://purl.org/ctdl/vocabs/audience/FullTime",
-          "pref_label": "Full-Time",
-          "definition": "Participation in a learning opportunity to an extent that meets the opportunity's requirements for full-time status."
-      }
+        "https://desmsolutions.org/resources/abstract-classes/Citizen",
+        "https://desmsolutions.org/resources/abstract-classes/Competency",
+        "https://desmsolutions.org/resources/abstract-classes/Course",
   ]
 }
 ```
@@ -99,5 +78,142 @@ All the resources in the DESM tool can be accessed as JSON-LD through the `resou
   "mappingPredicates": {...},
   "profileAdministrator": {...},
   "standardsOrganizations": [...]
+}
+```
+
+## Data Standards Organizations List
+`/resources/organizations`
+
+**Example Response**
+```
+[
+    "https://desmsolutions.org/resources/organizations/Credential+Registry",
+    "https://desmsolutions.org/resources/organizations/PESC",
+]
+```
+
+## Specific Data Standards Organization
+`/resources/organizations/Credential+Registry`
+
+**Example Response**
+```
+{
+    "uri": "https://desmsolutions.org/resources/organizations/Credential+Registry",
+    "email": "info@dso.com",
+    "configurationProfile": "https://desmsolutions.org/resources/configuration-profiles/Test+Configuration+Profile",
+    "name": "Credential Registry",
+    "created_at": "2022-02-24T16:56:22.358Z"
+}
+```
+
+## Predicate Sets List
+`/resources/predicate-sets`
+
+**Example Response**
+```
+[
+    {
+        "uri": "https://desmsolutions.org/resources/predicate-sets/Organization+Type",
+        "concepts": [
+            "https://desmsolutions.org/resources/predicates/Aggregated",
+            "https://desmsolutions.org/resources/predicates/Alternative-Non-Traditional+School",
+            "https://desmsolutions.org/resources/predicates/Assessment+Body"
+        ]
+    }
+]
+```
+
+## Specific Predicate Set
+`/resources/predicates/Aggregated`
+
+**Example Response**
+```
+{
+  "name": "Organization Type",
+  "uri": "https://desmsolutions.org/resources/predicate-sets/Organization+Type",
+  "source_uri": "https://purl.org/ctdl/terms/OrganizationType",
+  "description": null,
+  "created_at": "2022-02-24T20:12:31.474Z",
+  "concepts": [
+        "https://desmsolutions.org/resources/predicates/Aggregated",
+        "https://desmsolutions.org/resources/predicates/Alternative-Non-Traditional+School",
+        "https://desmsolutions.org/resources/predicates/Assessment+Body",
+  ]
+}
+```
+
+## Specific Predicate
+`/resources/predicates/Issue`
+
+**Example Response**
+```
+{
+    "uri": "https://desmsolutions.org/resources/predicates/Issue",
+    "source_uri": "http://desmsolutions.org/concepts/concepts/issue",
+    "pref_label": "Issue",
+    "definition": "Annotation to explain alignment where necessary to clarify or to interpret the mapping."
+}
+```
+
+## Specifications List
+`/resources/specifications`
+
+**Example Response**
+```
+[
+    "https://desmsolutions.org/resources/specifications/Schema+file+1",
+    "https://desmsolutions.org/resources/specifications/Schema+file+2",
+    "https://desmsolutions.org/resources/specifications/Credential+Registry"
+]
+```
+
+## Specific Specification
+`/resources/specifications/Credential+Registry`
+
+**Example Response**
+```
+{
+  "name": "Credential Registry 1",
+  "uri": "https://desmsolutions.org/resources/specifications/Credential+Registry",
+  "version": "v1",
+  "use_case": "",
+  "domain": "https://desmsolutions.org/resources/abstract-classes/Former+Student+Alumni",
+  "terms": [
+      "https://desmsolutions.org/resources/terms/Ceterms+affiliation",
+      "https://desmsolutions.org/resources/terms/Ceterms+approves",
+      "https://desmsolutions.org/resources/terms/Ceterms+copyrightHolder"
+  ]
+}
+```
+
+## Specific Term
+`/resources/terms/baseSalary`
+
+**Example Response**
+```
+{
+    "@id": "https://schema.org/baseSalary",
+    "http://www.w3.org/2000/01/rdf-schema#comment": "The base salary of the job or of an employee in an EmployeeRole.",
+    "http://www.w3.org/2000/01/rdf-schema#label": "baseSalary",
+    "https://schema.org/domainIncludes": [
+        {
+            "@id": "https://schema.org/EmployeeRole"
+        },
+        {
+            "@id": "https://schema.org/JobPosting"
+        }
+    ],
+    "https://schema.org/rangeIncludes": [
+        {
+            "@id": "https://schema.org/MonetaryAmount"
+        },
+        {
+            "@id": "https://schema.org/Number"
+        },
+        {
+            "@id": "https://schema.org/PriceSpecification"
+        }
+    ],
+    "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
 }
 ```
